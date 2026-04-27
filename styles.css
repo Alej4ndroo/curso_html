@@ -1,0 +1,16 @@
+.caja{
+    color: blue;
+    font-family: Arial;
+    font-size: 60px;
+    font-weight: bold;
+    text-align: left;
+    background-color: yellow;
+}
+
+.cajota{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    background-color: rgb(253, 173, 173);
+}
